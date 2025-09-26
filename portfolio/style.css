@@ -1,0 +1,353 @@
+/* --- Global Styles & Reset --- */
+:root {
+    --primary-color: #3498db; /* Blue for accents */
+    --secondary-color: #2c3e50; /* Dark color for text/background */
+    --light-color: #ecf0f1; /* Light gray for backgrounds */
+    --white: #ffffff;
+    --font-family: 'Roboto', sans-serif;
+    
+    /* Skill Colors */
+    --frontend-color: #e65100; /* Deep Orange for HTML/CSS/JS */
+    --backend-color: #007bff; /* Bright Blue for Python/Java */
+    --general-color: #555555; /* Dark Gray for C */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-family);
+    line-height: 1.6;
+    background-color: var(--light-color);
+    color: var(--secondary-color);
+}
+
+h1, h2, h3 {
+    margin-bottom: 0.5em;
+}
+
+a {
+    text-decoration: none;
+    color: var(--primary-color);
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #2980b9; /* Slightly darker blue */
+}
+
+/* --- Utility Classes --- */
+.content-section {
+    padding: 4rem 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.button {
+    display: inline-block;
+    background: var(--primary-color);
+    color: var(--white);
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 5px;
+    font-weight: 700;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover {
+    background: #2980b9;
+    color: var(--white);
+}
+
+/* ------------------------------------------------------------------ */
+/* --- Header & Navigation --- */
+/* ------------------------------------------------------------------ */
+header {
+    background: var(--secondary-color);
+    color: var(--white);
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky; 
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--white);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: var(--white);
+    font-weight: 400;
+    padding: 0.5rem 0;
+}
+
+nav ul li a:hover {
+    border-bottom: 2px solid var(--primary-color);
+    color: var(--white);
+}
+
+/* ------------------------------------------------------------------ */
+/* --- Hero Section --- */
+/* ------------------------------------------------------------------ */
+.hero-section {
+    /* Replace 'hero-background.jpg' with your image path */
+    background-color: var(--secondary-color);
+    color: var(--white);
+    text-align: center;
+    padding: 8rem 5%;
+}
+
+.hero-section h1 {
+    font-size: 3rem;
+    margin-bottom: 0.2em;
+}
+
+.tagline {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    font-weight: 400;
+}
+
+/* ------------------------------------------------------------------ */
+/* --- About Section --- */
+/* ------------------------------------------------------------------ */
+.about-content {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+/* ------------------------------------------------------------------ */
+/* --- Skills Section --- */
+/* ------------------------------------------------------------------ */
+#skills {
+    background-color: var(--white);
+}
+
+.skills-card-box {
+    /* Box Styling */
+    background: var(--white);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); 
+    border-left: 5px solid var(--primary-color); 
+    margin-top: 2rem;
+}
+
+.skills-card-box h3 {
+    color: var(--secondary-color);
+    border-bottom: 1px solid var(--light-color);
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.skills-container {
+    padding-top: 1rem;
+}
+
+.skills-list {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 10px; 
+    list-style: none;
+    margin-top: 0;
+}
+
+/* Base style for all badges */
+.skill-badge {
+    color: var(--white);
+    padding: 8px 15px;
+    border-radius: 20px; 
+    font-weight: 700;
+    font-size: 0.9rem;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+/* Specific colors for different types of skills */
+.frontend-skill {
+    background-color: var(--frontend-color);
+}
+
+.backend-skill {
+    background-color: var(--backend-color);
+}
+
+.general-skill {
+    background-color: var(--general-color);
+}
+
+.skill-badge:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+
+/* ------------------------------------------------------------------ */
+/* --- Projects Section --- */
+/* ------------------------------------------------------------------ */
+#projects {
+    background-color: var(--light-color);
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 2rem;
+}
+
+.project-card {
+    background: var(--white);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.project-link {
+    display: inline-block;
+    margin-top: 10px;
+    font-weight: 700;
+}
+
+
+/* ------------------------------------------------------------------ */
+/* --- Contact Section --- */
+/* ------------------------------------------------------------------ */
+#contact {
+    text-align: center;
+    background-color: var(--white);
+}
+
+.contact-form {
+    max-width: 600px; 
+    margin: 2rem auto;
+    padding: 30px;
+    background: var(--light-color);
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    text-align: left; 
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+    color: var(--secondary-color);
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-family: var(--font-family);
+    transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--primary-color);
+    outline: none;
+    box-shadow: 0 0 5px rgba(52, 152, 219, 0.3);
+}
+
+.form-group textarea {
+    resize: vertical; 
+}
+
+.submit-button {
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    text-align: center;
+}
+
+.social-links {
+    margin-top: 3rem; 
+    margin-bottom: 1rem;
+}
+
+.social-links a {
+    margin: 0 10px;
+    font-weight: 700;
+}
+
+
+/* ------------------------------------------------------------------ */
+/* --- Footer --- */
+/* ------------------------------------------------------------------ */
+footer {
+    background: var(--secondary-color);
+    color: var(--white);
+    text-align: center;
+    padding: 1.5rem 5%;
+    font-size: 0.9rem;
+}
+
+
+/* ------------------------------------------------------------------ */
+/* --- Media Query for Smaller Screens (Mobile Responsiveness) --- */
+/* ------------------------------------------------------------------ */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        padding-bottom: 1rem;
+    }
+
+    nav ul {
+        margin-top: 15px;
+        justify-content: center;
+    }
+
+    nav ul li {
+        margin: 0 10px;
+    }
+
+    .hero-section {
+        padding: 6rem 5%;
+    }
+
+    .hero-section h1 {
+        font-size: 2.5rem;
+    }
+
+    .about-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .skills-list {
+        justify-content: center; /* Center badges on small screens */
+    }
+}
